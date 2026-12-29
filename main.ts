@@ -1,3 +1,4 @@
+// One sentence, in the keys' own voice, for make.fun.
 const { mkdirSync, writeFileSync } = require("node:fs");
 const { join } = require("node:path");
 
